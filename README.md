@@ -1,4 +1,4 @@
-# Landing page de imóvel (chácara, sítio, terreno, casa)
+# Landing page de imóvel 
 
 SvelteKit 3 + Svelte 5 · página estática · mapa 3D com relevo real (MapLibre).
 
