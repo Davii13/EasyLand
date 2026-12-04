@@ -1,0 +1,28 @@
+/* Tema RURAL: verde floresta, creme e sálvia. Sans geométrica leve. Fotos em arco. */
+[data-theme='rural'] {
+	--bg: #0f2018;
+	--bg-2: #132a1f;
+	--superficie: #1a3427;
+	--ink: #eceade;
+	--ink-2: rgba(236, 234, 222, 0.72);
+	--ink-3: rgba(236, 234, 222, 0.52);
+	--linha: rgba(236, 234, 222, 0.13);
+	--linha-forte: rgba(236, 234, 222, 0.34);
+	--acento: #a7b99a;
+
+	--botao-bg: #eceade;
+	--botao-bg-hover: #dfe3d3;
+	--botao-ink: #0f2018;
+
+	--font-display: 'Jost Variable', 'Jost', system-ui, sans-serif;
+	--font-body: 'Figtree Variable', 'Figtree', system-ui, sans-serif;
+	--display-peso: 300;
+	--display-escala: 1;
+	--display-tracking: -0.012em;
+	--enfase-peso: 300;
+	--enfase-cor: var(--acento);
+
+	--raio: 2px;
+	--arco: 999px 999px 2px 2px;
+	--secao-pad: clamp(6rem, 12vw, 10rem);
+}

@@ -1,0 +1,29 @@
+/* Tema URBANO: preto quente e areia. Serifada Garamond com itálico para ênfase (acentua bem o português). Cantos retos. */
+[data-theme='urbano'] {
+	--bg: #141311;
+	--bg-2: #1a1916;
+	--superficie: #22201c;
+	--ink: #efe9de;
+	--ink-2: rgba(239, 233, 222, 0.7);
+	--ink-3: rgba(239, 233, 222, 0.5);
+	--linha: rgba(239, 233, 222, 0.12);
+	--linha-forte: rgba(239, 233, 222, 0.32);
+	--acento: #c8a46b;
+
+	--botao-bg: #c8a46b;
+	--botao-bg-hover: #d6b47d;
+	--botao-ink: #141311;
+
+	--font-display: 'EB Garamond Variable', 'EB Garamond', Georgia, serif;
+	--font-body: 'Manrope Variable', 'Manrope', system-ui, sans-serif;
+	--display-peso: 400;
+	--display-escala: 1.06;
+	--display-tracking: -0.01em;
+	--enfase-peso: 400;
+	--enfase-cor: var(--acento);
+
+	--raio: 0px;
+	--arco: 0px;
+	--secao-pad: clamp(6rem, 11vw, 9rem);
+}
+
